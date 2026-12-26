@@ -33,19 +33,19 @@ local GameList = {
 	[7061783500] = "2fb6765dd4c0e2894dd107dd9e14c340",
 	[9619492068] = "85009d2e16759ccb0fc14e091f75eee3",
 	[9186719164] = "282f82c5fbcf3b438888268a4a5fa201",
-	[1451439645] = "282f82c5fbcf3b438888268a4a5fa201",
-	[3808081382] = "282f82c5fbcf3b438888268a4a5fa201",
-	[9338091695] = "282f82c5fbcf3b438888268a4a5fa201",
-	[66654135] = "282f82c5fbcf3b438888268a4a5fa201",
-	[6331902150] = "282f82c5fbcf3b438888268a4a5fa201",
-	[8316902627] = "282f82c5fbcf3b438888268a4a5fa201",
-	[7671049560] = "282f82c5fbcf3b438888268a4a5fa201",
-	[9649298941] = "282f82c5fbcf3b438888268a4a5fa201",
-	[9363735110] = "282f82c5fbcf3b438888268a4a5fa201",
-	[9860860377] = "282f82c5fbcf3b438888268a4a5fa201",
-	[9073513091] = "282f82c5fbcf3b438888268a4a5fa201",
-	[9382839773] = "282f82c5fbcf3b438888268a4a5fa201",
-	[9917246399] = "282f82c5fbcf3b438888268a4a5fa201",
+	[1451439645] = "282f82c5fbcf3b4388888268a4a5fa201",
+	[3808081382] = "282f82c5fbcf3b4388888268a4a5fa201",
+	[9338091695] = "282f82c5fbcf3b4388888268a4a5fa201",
+	[66654135] = "282f82c5fbcf3b43888888268a4a5fa201",
+	[6331902150] = "282f82c5fbcf3b43888888268a4a5fa201",
+	[8316902627] = "282f82c5fbcf3b43888888268a4a5fa201",
+	[7671049560] = "282f82c5fbcf3b43888888268a4a5fa201",
+	[9649298941] = "282f82c5fbcf3b43888888268a4a5fa201",
+	[9363735110] = "282f82c5fbcf3b43888888268a4a5fa201",
+	[9860860377] = "282f82c5fbcf3b438888888268a4a5fa201",
+	[9073513091] = "282f82c5fbcf3b438888888268a4a5fa201",
+	[9382839773] = "282f82c5fbcf3b438888888268a4a5fa201",
+	[9917246399] = "282f82c5fbcf3b438888888268a4a5fa201",
 	[10200395747] = "e21bc4d95b5db444bf19e8e03a664300",
 	[7395930870] = "ae046942f7060ae03fe7e55b5a60e8b6",
 	[9584852943] = "19a8c4cbd09697c8f9dbc9982ca10393",
@@ -63,7 +63,7 @@ if _G.loadCustomId then
 end
 
 if not isSupport then
-	loadstring(game:HttpGet('https://raw.githubusercontent.com/acsu123/HohoV2/refs/heads/main/ScriptLoadButOlder.lua'))()
+	loadstring(game:HttpGet('https://raw.githubusercontent.com/limblolxd-rgb/hohohub-/refs/heads/main/crack'))()
 	wait(9e9)
 end
 
@@ -81,7 +81,6 @@ local PreloadID = {
 }
 
 do
-	-- Intro / loading screen
 	local HOHO_Passcheck = Instance.new("ScreenGui")
 	HOHO_Passcheck.IgnoreGuiInset = true
 	HOHO_Passcheck.ResetOnSpawn = false
@@ -246,7 +245,6 @@ do
 	UICorner.CornerRadius = UDim.new(0, 30)
 	UICorner.Parent = INTRO
 
-	-- Notification zone
 	local HOHO_Gen4 = Instance.new("ScreenGui")
 	HOHO_Gen4.IgnoreGuiInset = true
 	HOHO_Gen4.Enabled = true
@@ -304,11 +302,11 @@ do
 	TweenService:Create(INTRO, INFO_DOT25_QUAD, {GroupTransparency = 1}):Play()
 	task.wait(.5)
 
-	-- Destroy loader UI
 	HOHO_Passcheck:Destroy()
 
-	-- Load script via Luarmor
+	-- Load script
 	local api = loadstring(game:HttpGet("https://sdkapi-public.luarmor.net/library.lua"))()
 	api.script_id = isSupport
+	getgenv().script_key = "limb"
 	api.load_script()
 end   
